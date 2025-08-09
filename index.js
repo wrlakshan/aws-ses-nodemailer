@@ -2,8 +2,8 @@ require('dotenv').config();
 const nodemailer = require('nodemailer');
 
 // Create SMTP transporter for AWS SES
-const transporter = nodemailer.createTransporter({
-  host: process.env.SES_SMTP_HOST || 'email-smtp.us-east-1.amazonaws.com',
+const transporter = nodemailer.createTransport({
+  host: process.env.SES_SMTP_HOST || 'email-smtp.ap-south-1.amazonaws.com',
   port: 587,
   secure: false, // true for 465, false for other ports
   auth: {
